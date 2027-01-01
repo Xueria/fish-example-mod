@@ -29,7 +29,7 @@ dependencies {
     // Add fish mod loader dependency
     "loader"("com.github.MinecraftIsTooEasy:FishModLoader:3.4.2")
 
-    implementation("io.github.xueria:fabric-language-kotlin:1.14.1+kotlin.2.4.20")
+    implementation("io.github.xueria:fabric-language-kotlin:1.14.4+kotlin.2.5.0")
 }
 
 loom {
